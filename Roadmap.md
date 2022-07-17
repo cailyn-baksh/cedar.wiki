@@ -23,3 +23,4 @@ Features planned for each release. Bold features are *important*, and ~~should n
 - [ ] Timers
 - [ ] **Window Scrolling**
 - [ ] Group widget
+- [ ] **Version checking macros**
