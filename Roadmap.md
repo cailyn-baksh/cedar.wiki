@@ -1,6 +1,6 @@
 Features planned for each release. Bold features are *important*, and ~~should not~~ cannot be pushed back to future versions.
 
-## Release 1.0.0 &mdash; 73% complete
+## Release 1.0.0 &mdash; 70% complete
 - [x] Mainloop
   - [x] Event dispatching
   - [x] Painting
