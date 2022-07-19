@@ -32,3 +32,4 @@ Features planned for each release. Bold features are *important*, and ~~should n
   - [ ] Yes/No dialog
 - [ ] Hotkeys
 - [ ] Timers
+- [ ] Colours
