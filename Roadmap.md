@@ -1,6 +1,6 @@
 Features planned for each release. Bold features are *important*, and ~~should not~~ cannot be pushed back to future versions.
 
-## Release 1.0.0 &mdash; 94% complete
+## Release 1.0.0 &mdash; 95% complete
 - [x] Mainloop
   - [x] Event dispatching
   - [x] Painting
@@ -17,8 +17,9 @@ Features planned for each release. Bold features are *important*, and ~~should n
 - [x] Widget interface
 - [x] Label widget
 - [x] Button widget
-- [ ] **Window Scrolling**
+- [x] **Window Scrolling**
 - [x] **Version checking macros**
+- [ ] Colours
 
 ## Release 1.1.0
 - [ ] Canvas Widget
@@ -32,4 +33,3 @@ Features planned for each release. Bold features are *important*, and ~~should n
   - [ ] Yes/No dialog
 - [ ] Hotkeys
 - [ ] Timers
-- [ ] Colours
