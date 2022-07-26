@@ -1,6 +1,6 @@
 Features planned for each release. Bold features are *important*, and ~~should not~~ cannot be pushed back to future versions.
 
-## Release 1.0.0 &mdash; 100% complete
+## Release 1.0.0 &mdash; Current Release
 - [x] Mainloop
   - [x] Event dispatching
   - [x] Painting
@@ -20,7 +20,7 @@ Features planned for each release. Bold features are *important*, and ~~should n
 - [x] Window Scrolling
 - [x] Version checking macros
 
-## Release 1.1.0
+## Release 1.1.0 &mdash; 0% complete
 - [ ] Canvas Widget
 - [ ] Checkbox Widget
 - [ ] Textbox Widget
