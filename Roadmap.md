@@ -31,9 +31,9 @@ Features planned for each release. Bold features are *important*, and ~~should n
   - [ ] Confirm dialog (Ok/Cancel)
   - [ ] Yes/No dialog
 - [ ] **Timers**
-- [ ] ~~Hotkeys~~ (deprecated)
 - [ ] **Colours**
 - [ ] **Implement `disabled` flag in Button**
+- ~~Hotkeys~~ (deprecated)
 
 ## Release 2.0.0
  - [ ] More intuitive window navigation
