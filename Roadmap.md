@@ -30,9 +30,9 @@ Features planned for each release. Bold features are *important*, and ~~should n
   - [ ] Info dialog
   - [ ] Confirm dialog (Ok/Cancel)
   - [ ] Yes/No dialog
-- [ ] Hotkeys
 - [ ] Timers
 - [ ] Colours
+- [ ] Implement `disabled` flag in Button
 
 ## Release 2.0.0
  - [ ] More intuitive window navigation
