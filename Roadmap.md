@@ -36,5 +36,6 @@ Features planned for each release. Bold features are *important*, and ~~should n
 - ~~Hotkeys~~ (deprecated)
 
 ## Release 2.0.0
- - [ ] More intuitive window navigation
- - ~~Hotkeys~~ (removed)
+- [ ] More intuitive window navigation
+- [ ] On-Screen Keyboard
+- ~~Hotkeys~~ (removed)
