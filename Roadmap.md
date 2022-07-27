@@ -36,6 +36,8 @@ Features planned for each release. Bold features are *important*, and ~~should n
 - ~~Hotkeys~~ (deprecated)
 
 ## Release 2.0.0
-- [ ] More intuitive window navigation
+- [ ] More intuitive navigation
+  - [ ] Navigation moves to nearest widget instead of next widget
 - [ ] On-Screen Keyboard
+- [ ] Replace some linked lists with variable length arrays where appropriate
 - ~~Hotkeys~~ (removed)
