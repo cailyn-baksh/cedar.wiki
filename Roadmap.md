@@ -26,6 +26,7 @@ Features planned for each release. Bold features are *important*, and ~~should n
 - [ ] **Textbox Widget**
 - [ ] Radio Widget
 - [ ] Group widget
+- [ ] Picturebox widget
 - [ ] Dialogs
   - [ ] Info dialog
   - [ ] Confirm dialog (Ok/Cancel)
@@ -33,6 +34,7 @@ Features planned for each release. Bold features are *important*, and ~~should n
 - [x] **Timers**
 - [ ] **Colours**
 - [ ] **Implement `disabled` flag in Button**
+- [ ] Fonts
 - ~~Hotkeys~~ (deprecated)
 
 ## Release 2.0.0
