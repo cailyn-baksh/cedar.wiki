@@ -20,7 +20,7 @@ Features planned for each release. Bold features are *important*, and ~~should n
 - [x] Window Scrolling
 - [x] Version checking macros
 
-## Release 1.1.0 &mdash; 17% complete
+## Release 1.1.0 &mdash; 14% complete
 - [ ] **Canvas Widget**
 - [x] **Checkbox Widget**
 - [ ] **Textbox Widget**
