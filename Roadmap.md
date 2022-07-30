@@ -20,13 +20,16 @@ Features planned for each release. Bold features are *important*, and ~~should n
 - [x] Window Scrolling
 - [x] Version checking macros
 
-## Release 1.1.0 &mdash; 14% complete
-- [ ] **Canvas Widget**
-- [x] **Checkbox Widget**
-- [ ] **Textbox Widget**
-- [ ] Radio Widget
-- [ ] Group widget
-- [ ] Picturebox widget
+## Release 1.1.0 &mdash; 20% complete
+- Utils
+  - [x] Sprite Color Masks
+- New Widgets
+  - [ ] **Canvas Widget**
+  - [x] **Checkbox Widget**
+  - [ ] **Textbox Widget**
+  - [ ] Radio Widget
+  - [ ] Group widget
+  - [ ] Picturebox widget
 - [ ] Dialogs
   - [ ] Info dialog
   - [ ] Confirm dialog (Ok/Cancel)
@@ -35,11 +38,13 @@ Features planned for each release. Bold features are *important*, and ~~should n
 - [ ] **Colours**
 - [ ] **Implement `disabled` flag in Button**
 - [ ] Fonts
-- ~~Hotkeys~~ (deprecated)
+- Deprecated
+  - ~~Hotkeys~~
 
 ## Release 2.0.0
 - [ ] More intuitive navigation
   - [ ] Navigation moves to nearest widget instead of next widget
 - [ ] On-Screen Keyboard
 - [ ] Replace some linked lists with variable length arrays where appropriate
-- ~~Hotkeys~~ (removed)
+- Removed
+  - ~~Hotkeys~~ (removed)
