@@ -46,5 +46,6 @@ Features planned for each release. Bold features are *important*, and ~~should n
   - [ ] Navigation moves to nearest widget instead of next widget
 - [ ] On-Screen Keyboard
 - [ ] Replace some linked lists with variable length arrays where appropriate
+- [ ] 2bpp sprite masks
 - Removed
   - ~~Hotkeys~~ (removed)
