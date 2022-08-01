@@ -20,7 +20,7 @@ Features planned for each release. Bold features are *important*, and ~~should n
 - [x] Window Scrolling
 - [x] Version checking macros
 
-## Release 1.1.0 &mdash; 36% complete
+## Release 1.1.0 &mdash; 56% complete
 - Utils
   - [x] Sprite Color Masks
 - New Widgets
@@ -29,16 +29,18 @@ Features planned for each release. Bold features are *important*, and ~~should n
   - [ ] **Textbox Widget**
   - [x] Radio Widget
   - [ ] Picturebox widget
+- [x] **Timers**
+- [x] **Colours**
+- [ ] **Implement `disabled` flag in Button**
+- Deprecated
+  - ~~Hotkeys~~
+
+## Release 1.2.0
 - [ ] Dialogs
   - [ ] Info dialog
   - [ ] Confirm dialog (Ok/Cancel)
   - [ ] Yes/No dialog
-- [x] **Timers**
-- [x] **Colours**
-- [ ] **Implement `disabled` flag in Button**
 - [ ] Fonts
-- Deprecated
-  - ~~Hotkeys~~
 
 ## Release 2.0.0
 - [ ] More intuitive navigation
