@@ -20,15 +20,14 @@ Features planned for each release. Bold features are *important*, and ~~should n
 - [x] Window Scrolling
 - [x] Version checking macros
 
-## Release 1.1.0 &mdash; 27% complete
+## Release 1.1.0 &mdash; 36% complete
 - Utils
   - [x] Sprite Color Masks
 - New Widgets
   - [ ] **Canvas Widget**
   - [x] **Checkbox Widget**
   - [ ] **Textbox Widget**
-  - [ ] Radio Widget
-  - [ ] Group widget
+  - [x] Radio Widget
   - [ ] Picturebox widget
 - [ ] Dialogs
   - [ ] Info dialog
