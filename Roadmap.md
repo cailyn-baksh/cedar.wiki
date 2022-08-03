@@ -43,6 +43,12 @@ Features planned for each release. Bold features are *important*, and ~~should n
 - [ ] Fonts
 
 ## Release 2.0.0
+- [ ] Improve API
+  - [ ] Rename `cedar` prefix to `cdr`
+  - [ ] Implement event for setting widget properties
+- [ ] Improve menubar
+  - [ ] Battery indicator
+  - [ ] Alpha & 2nd key indicator
 - [ ] More intuitive navigation
   - [ ] Navigation moves to nearest widget instead of next widget
 - [ ] On-Screen Keyboard
